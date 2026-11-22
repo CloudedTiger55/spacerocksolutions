@@ -22,9 +22,7 @@
   --radius:24px;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box;}
 
 html{
   scroll-behavior:smooth;
@@ -42,17 +40,9 @@ body{
   line-height:1.55;
 }
 
-a{
-  text-decoration:none;
-  color:inherit;
-}
+a{text-decoration:none;color:inherit;}
 
-button,
-input,
-select,
-textarea{
-  font-family:inherit;
-}
+button,input,select,textarea{font-family:inherit;}
 
 .wrap{
   width:min(1160px,92%);
@@ -83,9 +73,7 @@ textarea{
   font-weight:700;
 }
 
-.nav a:hover{
-  color:var(--navy);
-}
+.nav a:hover{color:var(--navy);}
 
 /* HERO */
 
@@ -157,18 +145,14 @@ h1{
   cursor:pointer;
 }
 
-.btn:hover{
-  transform:translateY(-2px);
-}
+.btn:hover{transform:translateY(-2px);}
 
 .btn-dark{
   background:var(--navy);
   color:white;
 }
 
-.btn-light{
-  background:white;
-}
+.btn-light{background:white;}
 
 .hero-art{
   position:relative;
@@ -225,13 +209,8 @@ h1{
   top:34px;
 }
 
-.space-rock:before{
-  left:34px;
-}
-
-.space-rock:after{
-  right:34px;
-}
+.space-rock:before{left:34px;}
+.space-rock:after{right:34px;}
 
 .space-rock span{
   position:absolute;
@@ -259,22 +238,9 @@ h1{
   font-size:24px;
 }
 
-.s1{
-  right:3%;
-  top:5%;
-}
-
-.s2{
-  left:9%;
-  top:20%;
-  color:var(--blue);
-}
-
-.s3{
-  right:25%;
-  bottom:2%;
-  color:var(--yellow);
-}
+.s1{right:3%;top:5%;}
+.s2{left:9%;top:20%;color:var(--blue);}
+.s3{right:25%;bottom:2%;color:var(--yellow);}
 
 .mini-stats{
   display:flex;
@@ -295,9 +261,7 @@ h1{
 
 /* GENERAL SECTIONS */
 
-section{
-  padding:88px 0;
-}
+section{padding:88px 0;}
 
 .section-top{
   display:flex;
@@ -328,12 +292,13 @@ h2{
   margin:0;
 }
 
-/* CANDIDATES */
+/* CANDIDATE ROSTER */
 
 .roster{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:16px;
+  align-items:stretch;
 }
 
 .card{
@@ -344,54 +309,50 @@ h2{
 }
 
 .candidate{
-  padding:23px;
-  min-height:235px;
+  padding:21px 21px 19px;
+  min-height:158px;
   position:relative;
   overflow:hidden;
-}
-
-.candidate:after{
-  content:"✦";
-  position:absolute;
-  right:18px;
-  top:13px;
-  color:var(--yellow);
-  font-size:20px;
+  box-shadow:0 3px 12px rgba(20,40,61,.035);
+  border-radius:14px;
+  border:1px solid #dce8ef;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
 }
 
 .candidate-tag{
   display:block;
-  font-size:1.02rem;
-  font-weight:950;
-  line-height:1.15;
-  letter-spacing:-.025em;
-  text-transform:uppercase;
-  color:#142b45;
-  background:#e6f3fa;
-  border:1px solid #bfdce9;
-  border-radius:16px;
-  padding:16px 17px;
-  margin:0 0 18px;
-  box-shadow:inset 0 -2px 0 rgba(75,134,173,.08);
-}
-
-.candidate h3{
-  font-size:.96rem;
-  letter-spacing:-.025em;
-  line-height:1.2;
-  margin:0 0 8px;
-}
-
-.candidate p{
-  font-size:.86rem;
-  color:var(--muted);
+  font-size:.78rem;
+  font-weight:850;
+  line-height:1.3;
+  letter-spacing:.015em;
+  color:#244d68;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:0;
   margin:0 0 10px;
 }
 
-.focus{
-  color:var(--ink)!important;
-  font-size:.82rem!important;
+.candidate h3{
+  font-size:.7rem;
+  letter-spacing:.11em;
+  line-height:1.3;
+  text-transform:uppercase;
+  color:#6b8292;
+  margin:0 0 9px;
+  font-weight:800;
 }
+
+.candidate p{
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--muted);
+  margin:0 0 6px;
+}
+
+.candidate p:last-child{margin-bottom:0;}
 
 /* OPPORTUNITIES */
 
@@ -418,13 +379,8 @@ h2{
   background:rgba(75,134,173,.07);
 }
 
-.opps .kicker{
-  color:#4b86ad;
-}
-
-.opps .section-desc{
-  color:#627487;
-}
+.opps .kicker{color:#4b86ad;}
+.opps .section-desc{color:#627487;}
 
 .opportunity-grid{
   display:grid;
@@ -571,9 +527,7 @@ h2{
   margin:12px 0;
 }
 
-.contact-copy p{
-  color:var(--muted);
-}
+.contact-copy p{color:var(--muted);}
 
 .email{
   display:inline-block;
@@ -602,9 +556,7 @@ label{
   color:#52687b;
 }
 
-input,
-select,
-textarea{
+input,select,textarea{
   width:100%;
   max-width:100%;
   min-width:0;
@@ -622,9 +574,7 @@ textarea{
   resize:vertical;
 }
 
-.full{
-  grid-column:1/-1;
-}
+.full{grid-column:1/-1;}
 
 .form-note{
   font-size:.73rem;
@@ -684,9 +634,7 @@ footer{
 
 @media(max-width:900px){
 
-  .hero-grid{
-    grid-template-columns:1fr;
-  }
+  .hero-grid{grid-template-columns:1fr;}
 
   .hero-art{
     max-width:520px;
@@ -695,15 +643,12 @@ footer{
   }
 
   .roster{
-    grid-template-columns:repeat(2,1fr);
+    grid-template-columns:repeat(2,minmax(0,1fr));
   }
 
-  .contact-grid{
-    grid-template-columns:1fr;
-  }
+  .contact-grid{grid-template-columns:1fr;}
 
-  .contact-copy,
-  form{
+  .contact-copy,form{
     width:100%;
     min-width:0;
   }
@@ -713,20 +658,15 @@ footer{
 
 @media(max-width:650px){
 
-  html,
-  body{
+  html,body{
     overflow-x:hidden;
     width:100%;
     max-width:100%;
   }
 
-  .nav{
-    display:none;
-  }
+  .nav{display:none;}
 
-  .hero{
-    padding-top:35px;
-  }
+  .hero{padding-top:35px;}
 
   .hero-art{
     min-height:300px;
@@ -739,21 +679,13 @@ footer{
     width:210px;
   }
 
-  .cloud.two{
-    width:190px;
-  }
+  .cloud.two{width:190px;}
 
-  section{
-    padding:65px 0;
-  }
+  section{padding:65px 0;}
 
-  .section-top{
-    display:block;
-  }
+  .section-top{display:block;}
 
-  .section-desc{
-    margin-top:14px;
-  }
+  .section-desc{margin-top:14px;}
 
   .roster,
   .opportunity-grid,
@@ -761,21 +693,16 @@ footer{
     grid-template-columns:1fr;
   }
 
-  .full{
-    grid-column:auto;
-  }
+  .full{grid-column:auto;}
 
-  .inquiry-paths{
-    grid-template-columns:1fr;
-  }
+  .inquiry-paths{grid-template-columns:1fr;}
 
   .contact-grid{
     grid-template-columns:1fr;
     gap:14px;
   }
 
-  .contact-copy,
-  form{
+  .contact-copy,form{
     width:100%;
     min-width:0;
     padding:22px;
@@ -786,40 +713,22 @@ footer{
     max-width:calc(100% - 28px);
   }
 
-  .candidate,
-  .opp,
-  .card{
+  .candidate,.opp,.card{
     max-width:100%;
     min-width:0;
   }
 
-  .btn{
-    max-width:100%;
-  }
+  .btn{max-width:100%;}
+  .cta{max-width:100%;}
 
-  .cta{
-    max-width:100%;
-  }
+  h1{font-size:clamp(2.8rem,14vw,4.4rem);}
 
-  h1{
-    font-size:clamp(2.8rem,14vw,4.4rem);
-  }
+  .hero-copy{font-size:1rem;}
 
-  .hero-copy{
-    font-size:1rem;
-  }
+  .mini-stats{max-width:100%;}
+  .stat{max-width:100%;}
 
-  .mini-stats{
-    max-width:100%;
-  }
-
-  .stat{
-    max-width:100%;
-  }
-
-  input,
-  select,
-  textarea{
+  input,select,textarea{
     max-width:100%;
     min-width:0;
   }
@@ -830,15 +739,13 @@ footer{
 <body>
 
 <header class="wrap topbar">
-
   <a class="logo" href="#top">
-
+    <!-- Logo file is in the same folder as index.html. -->
     <img
       class="brand-logo"
       src="./logo.png"
       alt="SpaceRock Solutions"
     >
-
   </a>
 
   <nav class="nav">
@@ -846,20 +753,16 @@ footer{
     <a href="#opportunities">Opportunities</a>
     <a href="#contact">Contact</a>
   </nav>
-
 </header>
-
 
 <main id="top">
 
 <!-- HERO -->
 
 <section class="hero">
-
   <div class="wrap hero-grid">
 
     <div>
-
       <div class="pill">
         <span class="pill-dot"></span>
         Pediatric dental recruitment
@@ -888,12 +791,9 @@ footer{
         <span class="stat">Independent practices</span>
         <span class="stat">90-day · 50% refund guarantee</span>
       </div>
-
     </div>
 
-
     <div class="hero-art" aria-hidden="true">
-
       <span class="star s1">✦</span>
       <span class="star s2">✧</span>
       <span class="star s3">✦</span>
@@ -903,466 +803,225 @@ footer{
       </div>
 
       <div class="cloud one">
-
-        <strong>
-          For practice owners
-        </strong>
-
+        <strong>For practice owners</strong>
         <br>
-
         <span style="color:#647688;font-size:.84rem">
           Targeted searches. Qualified pediatric specialists. Direct conversations.
         </span>
-
       </div>
 
-
       <div class="cloud two">
-
-        <strong>
-          For pediatric specialists
-        </strong>
-
+        <strong>For pediatric specialists</strong>
         <br>
-
         <span style="color:#647688;font-size:.84rem">
           No candidate fees. Confidential access to independent practices.
         </span>
-
       </div>
-
     </div>
 
   </div>
-
 </section>
-
 
 <!-- CANDIDATE ROSTER -->
 
 <section id="roster">
-
   <div class="wrap">
 
     <div class="section-top">
-
       <div>
-
-        <div class="kicker">
-          Active candidate roster
-        </div>
+        <div class="kicker">Active candidate roster</div>
 
         <h2>
           Pediatric specialists<br>
           ready for the right market.
         </h2>
-
       </div>
 
       <p class="section-desc">
         Current profiles are shown by market. Detailed candidate information is shared privately with relevant practices.
       </p>
-
     </div>
-
 
     <div class="roster">
 
-
       <!-- 1 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Denver Area · CO
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2019)</b> · Pediatric Residency Completed (2021)
-        </p>
-
-        <p>
-          <b>Experience:</b> 5+ years of clinical pediatric practice.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Denver Area · CO</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2019)</b> · Pediatric Residency Completed (2021)</p>
+        <p><b>Experience:</b> 5+ years of clinical pediatric practice.</p>
       </article>
-
 
       <!-- 2 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Minneapolis / St. Paul · MN
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2021)</b> · Pediatric Residency Completed (2023)
-        </p>
-
-        <p>
-          <b>Experience:</b> 3+ years post-residency pediatric practice.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Minneapolis / St. Paul · MN</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2021)</b> · Pediatric Residency Completed (2023)</p>
+        <p><b>Experience:</b> 3+ years post-residency pediatric practice.</p>
       </article>
-
 
       <!-- 3 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Jacksonville Area · FL
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>Pediatric Dentistry Residency Graduate (2026)</b>
-        </p>
-
-        <p>
-          <b>Experience:</b> Recent residency graduate.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Jacksonville Area · FL</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>Pediatric Dentistry Residency Graduate (2026)</b></p>
+        <p><b>Experience:</b> Recent residency graduate.</p>
       </article>
-
 
       <!-- 4 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Memphis Area · TN
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2021)</b> · Pediatric Residency Completed (2023)
-        </p>
-
-        <p>
-          <b>Experience:</b> 3+ years specialized pediatric care.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Memphis Area · TN</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2021)</b> · Pediatric Residency Completed (2023)</p>
+        <p><b>Experience:</b> 3+ years specialized pediatric care.</p>
       </article>
-
 
       <!-- 5 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Southern California
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2020)</b> · Pediatric Residency Completed (2022) · Board-Certified
-        </p>
-
-        <p>
-          <b>Experience:</b> 4+ years clinical experience.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Southern California</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2020)</b> · Pediatric Residency Completed (2022) · Board-Certified</p>
+        <p><b>Experience:</b> 4+ years clinical experience.</p>
       </article>
-
 
       <!-- 6 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Southern California
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2019)</b> · Pediatric Residency Completed (2021)
-        </p>
-
-        <p>
-          <b>Experience:</b> 5+ years dedicated pediatric private practice.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Southern California</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2019)</b> · Pediatric Residency Completed (2021)</p>
+        <p><b>Experience:</b> 5+ years dedicated pediatric private practice.</p>
       </article>
-
 
       <!-- 7 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          New York City Metro · NY
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2021)</b> · Pediatric Residency Completed (2023)
-        </p>
-
-        <p>
-          <b>Experience:</b> 3+ years across hospital and private practice.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">New York City Metro · NY</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2021)</b> · Pediatric Residency Completed (2023)</p>
+        <p><b>Experience:</b> 3+ years across hospital and private practice.</p>
       </article>
-
 
       <!-- 8 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          New York City Metro · NY
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>Pediatric Dentistry Residency Graduate (2026)</b>
-        </p>
-
-        <p>
-          <b>Experience:</b> Recent residency graduate.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">New York City Metro · NY</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>Pediatric Dentistry Residency Graduate (2026)</b></p>
+        <p><b>Experience:</b> Recent residency graduate.</p>
       </article>
-
 
       <!-- 9 -->
-
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Cleveland Area · OH
-        </div>
-
-        <h3>
-          Pediatric Resident
-        </h3>
-
-        <p>
-          <b>Graduating 2027</b>
-        </p>
-
-        <p>
-          <b>Seeking:</b> Full-time pediatric dental opportunity in and around Cleveland following residency.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Cleveland Area · OH</div>
+        <h3>Pediatric Resident</h3>
+        <p><b>Graduating 2027</b></p>
+        <p><b>Seeking:</b> Full-time pediatric dental opportunity in and around Cleveland following residency.</p>
       </article>
 
-
-      <!-- 10 -->
-
+      <!-- 10 — ATLANTA -->
       <article class="card candidate">
-
-        <div class="candidate-tag">
-          Atlanta · GA
-        </div>
-
-        <h3>
-          Pediatric Specialist
-        </h3>
-
-        <p>
-          <b>DDS (2020)</b> · Pediatric Residency Completed (2022)
-        </p>
-
-        <p>
-          <b>Experience:</b> 4+ years of pediatric dental experience.
-        </p>
-
-        <p class="focus">
-          <b>Focus:</b> Open to opportunities in the area.
-        </p>
-
+        <div class="candidate-tag">Atlanta · GA</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2020)</b> · Pediatric Residency Completed (2022)</p>
+        <p><b>Experience:</b> 4+ years of pediatric dental experience.</p>
       </article>
 
+      <!-- 11 — EAST BAY AREA, 2027 GRADUATE -->
+      <article class="card candidate">
+        <div class="candidate-tag">East Bay Area · CA</div>
+        <h3>Pediatric Resident</h3>
+        <p><b>Graduating 2027</b></p>
+        <p>Seeking a full-time pediatric dental opportunity in the East Bay Area following residency.</p>
+      </article>
+
+      <!-- 12 — EAST BAY AREA -->
+      <article class="card candidate">
+        <div class="candidate-tag">East Bay Area · CA</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>Pediatric Residency Completed (2024)</b></p>
+        <p><b>Experience:</b> 2+ years.</p>
+      </article>
+
+      <!-- 13 — DFW -->
+      <article class="card candidate">
+        <div class="candidate-tag">DFW Area · TX</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>DDS (2021)</b> · Pediatric Residency Completed (2023)</p>
+      </article>
+
+      <!-- 14 — AUSTIN -->
+      <article class="card candidate">
+        <div class="candidate-tag">Austin · TX</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>Pediatric Residency Completed (2023)</b></p>
+        <p><b>Experience:</b> 3+ years.</p>
+      </article>
+
+      <!-- 15 — SAN ANTONIO -->
+      <article class="card candidate">
+        <div class="candidate-tag">San Antonio · TX</div>
+        <h3>Pediatric Specialist</h3>
+        <p><b>Pediatric Residency Completed (2024)</b></p>
+        <p><b>Experience:</b> 2+ years.</p>
+      </article>
 
     </div>
-
   </div>
-
 </section>
-
 
 <!-- OPPORTUNITIES -->
 
 <section id="opportunities" class="opps">
-
   <div class="wrap">
 
     <div class="section-top">
-
       <div>
-
-        <div class="kicker">
-          Confidential private practice opportunities
-        </div>
-
-        <h2>
-          Active opportunities.
-        </h2>
-
+        <div class="kicker">Confidential private practice opportunities</div>
+        <h2>Active opportunities.</h2>
       </div>
 
       <p class="section-desc">
         Current opportunities from independent practices. Specific practice identities and additional details are shared privately with qualified candidates.
       </p>
-
     </div>
-
 
     <div class="opportunity-grid">
 
-
       <!-- REDDING -->
-
       <article class="opp">
-
-        <div class="opp-location">
-          Redding Area · CA
-        </div>
-
-        <h3>
-          Full-Time Pediatric Dentist
-        </h3>
+        <div class="opp-location">Redding Area · CA</div>
+        <h3>Full-Time Pediatric Dentist</h3>
 
         <p>
           Independent practice opportunity in Northern California.
         </p>
 
         <div class="pay">
-
-          <strong>
-            $1,500/day guarantee — New Graduates
-          </strong>
-
-          <span>
-            New graduate guarantee.
-          </span>
-
+          <strong>$1,500/day guarantee — New Graduates</strong>
+          <span>New graduate guarantee.</span>
           <br>
-
-          <strong>
-            $2,000/day guarantee — Experienced Pediatric Dentists
-          </strong>
-
-          <span>
-            Daily guarantee for experienced candidates.
-          </span>
-
+          <strong>$2,000/day guarantee — Experienced Pediatric Dentists</strong>
+          <span>Or 30% of collections, whichever is higher.</span>
         </div>
 
         <ul class="details">
-
-          <li>
-            4 days/week standard; 5-day option available
-          </li>
-
-          <li>
-            Partnership track & relocation assistance
-          </li>
-
-          <li>
-            Direct clinical mentorship
-          </li>
-
-          <li>
-            Employer-paid malpractice, CE, licensing, dues, healthcare & 401(k)
-          </li>
-
+          <li>4 days/week standard; 5-day option available</li>
+          <li>Partnership track & relocation assistance</li>
+          <li>Direct clinical mentorship</li>
+          <li>Employer-paid malpractice, CE, licensing, dues, healthcare & 401(k)</li>
         </ul>
 
         <div class="area">
           ⛰ Mountain views · hiking · lower cost of living than major California metro hubs
         </div>
-
       </article>
 
-
       <!-- COLUMBUS -->
-
       <article class="opp">
-
-        <div class="opp-location">
-          Columbus Area · OH
-        </div>
-
-        <h3>
-          Full-Time Pediatric Dentist
-        </h3>
+        <div class="opp-location">Columbus Area · OH</div>
+        <h3>Full-Time Pediatric Dentist</h3>
 
         <div class="pay">
-
-          <strong>
-            $1,400/day guarantee vs. 40% collections
-          </strong>
-
-          <span>
-            Plus up to $50,000 sign-on bonus.
-          </span>
-
+          <strong>$1,400/day guarantee vs. 40% collections</strong>
+          <span>Plus up to $50,000 sign-on bonus.</span>
         </div>
 
         <p>
@@ -1373,32 +1032,16 @@ footer{
         <div class="area">
           Family-friendly suburbs · public schools · growing Midwest metro
         </div>
-
       </article>
 
-
       <!-- ASHEVILLE -->
-
       <article class="opp">
-
-        <div class="opp-location">
-          Asheville Area · NC
-        </div>
-
-        <h3>
-          Full-Time Pediatric Dentist
-        </h3>
+        <div class="opp-location">Asheville Area · NC</div>
+        <h3>Full-Time Pediatric Dentist</h3>
 
         <div class="pay">
-
-          <strong>
-            $1,600/day guarantee vs. 30% collections
-          </strong>
-
-          <span>
-            Whichever is higher.
-          </span>
-
+          <strong>$1,600/day guarantee vs. 30% collections</strong>
+          <span>Whichever is higher.</span>
         </div>
 
         <p>
@@ -1409,32 +1052,16 @@ footer{
         <div class="area">
           Blue Ridge Mountains · arts culture · historic downtown
         </div>
-
       </article>
 
-
       <!-- ANNAPOLIS -->
-
       <article class="opp">
-
-        <div class="opp-location">
-          Annapolis Area · MD
-        </div>
-
-        <h3>
-          Full-Time Pediatric Dentist
-        </h3>
+        <div class="opp-location">Annapolis Area · MD</div>
+        <h3>Full-Time Pediatric Dentist</h3>
 
         <div class="pay">
-
-          <strong>
-            $1,200/day guarantee vs. 35% production
-          </strong>
-
-          <span>
-            Whichever is higher; very good earning potential.
-          </span>
-
+          <strong>$1,200/day guarantee vs. 35% production</strong>
+          <span>Whichever is higher; very good earning potential.</span>
         </div>
 
         <p>
@@ -1445,32 +1072,16 @@ footer{
         <div class="area">
           Chesapeake Bay · waterfront community · access to D.C. & Baltimore
         </div>
-
       </article>
 
-
       <!-- SAN ANTONIO -->
-
       <article class="opp">
-
-        <div class="opp-location">
-          San Antonio Area · TX
-        </div>
-
-        <h3>
-          Full-Time Pediatric Dentist
-        </h3>
+        <div class="opp-location">San Antonio Area · TX</div>
+        <h3>Full-Time Pediatric Dentist</h3>
 
         <div class="pay">
-
-          <strong>
-            Competitive daily guarantee vs. 32% collections
-          </strong>
-
-          <span>
-            Guarantee based on experience.
-          </span>
-
+          <strong>Competitive daily guarantee vs. 32% collections</strong>
+          <span>Guarantee based on experience.</span>
         </div>
 
         <p>
@@ -1480,87 +1091,46 @@ footer{
         <div class="area">
           Family-oriented market · Texas growth · no state individual income tax
         </div>
-
       </article>
 
-
-      <!-- LOWELL -->
-
+      <!-- DFW, TEXAS -->
       <article class="opp">
-
-        <div class="opp-location">
-          Greater Lowell Area · MA
-        </div>
-
-        <h3>
-          Full-Time Pediatric Dentist
-        </h3>
+        <div class="opp-location">DFW Area · TX</div>
+        <h3>Full-Time Pediatric Dentist</h3>
 
         <div class="pay">
-
-          <strong>
-            Competitive daily guarantee + 40% quarterly bonus
-          </strong>
-
-          <span>
-            Bonus applies above guarantee.
-          </span>
-
+          <strong>$1,200 per diem or 35% of collections</strong>
         </div>
 
         <p>
-          <b>Schedule:</b>
-          3–4 days/week.
-
-          <b>Benefits:</b>
-          3 weeks paid vacation, 1 week sick leave, customizable benefits.
+          Very good earning potential in a very good practice environment.
         </p>
-
-        <div class="area">
-          Established private practice · near Boston · New England coastal towns
-        </div>
-
       </article>
 
-
     </div>
-
 
     <div class="location-note">
       Based in Bangalore, India · Exclusively focused on placing pediatric dentists in the United States
     </div>
 
   </div>
-
 </section>
-
 
 <!-- CONTACT -->
 
 <section id="contact">
-
   <div class="wrap">
 
     <div class="section-top">
-
       <div>
-
-        <div class="kicker">
-          Direct contact & custom inquiries
-        </div>
-
-        <h2>
-          Start an inquiry in under a minute.
-        </h2>
-
+        <div class="kicker">Direct contact & custom inquiries</div>
+        <h2>Start an inquiry in under a minute.</h2>
       </div>
 
       <p class="section-desc">
         Choose the path that fits you. Practice owners can request a custom search, and pediatric specialists can submit their profile for a market not currently listed.
       </p>
-
     </div>
-
 
     <div class="inquiry-paths">
 
@@ -1569,70 +1139,35 @@ footer{
         href="#contact-form"
         onclick="setInquiry('Practice Owner')"
       >
-
-        <span class="inquiry-icon">
-          ⌂
-        </span>
-
+        <span class="inquiry-icon">⌂</span>
         <span>
-
-          <strong>
-            Practice Owners
-          </strong>
-
-          <small>
-            Tell us where you are hiring.
-          </small>
-
+          <strong>Practice Owners</strong>
+          <small>Tell us where you are hiring.</small>
         </span>
-
       </a>
-
 
       <a
         class="inquiry-card"
         href="#contact-form"
         onclick="setInquiry('Pediatric Specialist / Resident')"
       >
-
-        <span class="inquiry-icon">
-          ✦
-        </span>
-
+        <span class="inquiry-icon">✦</span>
         <span>
-
-          <strong>
-            Pediatric Specialists & Residents
-          </strong>
-
-          <small>
-            Tell us where you want to practice.
-          </small>
-
+          <strong>Pediatric Specialists & Residents</strong>
+          <small>Tell us where you want to practice.</small>
         </span>
-
       </a>
 
     </div>
 
-
-    <div
-      class="contact-grid"
-      id="contact-form"
-    >
-
+    <div class="contact-grid" id="contact-form">
 
       <!-- CONTACT INFORMATION -->
 
       <div class="contact-copy">
+        <div style="font-size:1.8rem">✦ 🪨</div>
 
-        <div style="font-size:1.8rem">
-          ✦ 🪨
-        </div>
-
-        <h3>
-          Two simple ways to reach us.
-        </h3>
+        <h3>Two simple ways to reach us.</h3>
 
         <p>
           <strong>Practice owners:</strong>
@@ -1648,18 +1183,11 @@ footer{
           Every inquiry goes directly to Aswin at SpaceRock Solutions.
         </p>
 
-        <a
-          class="email"
-          href="mailto:aswin@spacerocksolutions.com"
-        >
+        <a class="email" href="mailto:aswin@spacerocksolutions.com">
           aswin@spacerocksolutions.com
         </a>
 
-
-        <div
-          style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"
-        >
-
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
           <button
             class="btn btn-dark"
             type="button"
@@ -1675,11 +1203,8 @@ footer{
           >
             Candidate Roster Inquiry
           </button>
-
         </div>
-
       </div>
-
 
       <!-- FORM -->
 
@@ -1691,42 +1216,17 @@ footer{
 
         <div class="form-grid">
 
-
           <div>
-
-            <label for="type">
-              I am a
-            </label>
-
-            <select
-              id="type"
-              name="Inquiry Type"
-              required
-            >
-
-              <option value="">
-                Select one
-              </option>
-
-              <option>
-                Practice Owner
-              </option>
-
-              <option>
-                Pediatric Specialist / Resident
-              </option>
-
+            <label for="type">I am a</label>
+            <select id="type" name="Inquiry Type" required>
+              <option value="">Select one</option>
+              <option>Practice Owner</option>
+              <option>Pediatric Specialist / Resident</option>
             </select>
-
           </div>
 
-
           <div>
-
-            <label for="name">
-              Name
-            </label>
-
+            <label for="name">Name</label>
             <input
               id="name"
               name="Name"
@@ -1734,16 +1234,10 @@ footer{
               autocomplete="name"
               required
             >
-
           </div>
 
-
           <div>
-
-            <label for="email">
-              Email
-            </label>
-
+            <label for="email">Email</label>
             <input
               id="email"
               name="Email"
@@ -1751,43 +1245,29 @@ footer{
               autocomplete="email"
               required
             >
-
           </div>
 
-
           <div>
-
-            <label for="market">
-              Market / Location
-            </label>
-
+            <label for="market">Market / Location</label>
             <input
               id="market"
               name="Market / Location"
               type="text"
               placeholder="City, State"
             >
-
           </div>
 
-
           <div class="full">
-
-            <label for="message">
-              Tell us what you need
-            </label>
-
+            <label for="message">Tell us what you need</label>
             <textarea
               id="message"
               name="Message"
               required
               placeholder="For example: hiring in Dallas; or seeking a role around Cleveland after residency..."
             ></textarea>
-
           </div>
 
         </div>
-
 
         <p class="form-note">
           Clicking send opens a professionally formatted email addressed to
@@ -1795,22 +1275,15 @@ footer{
           with your inquiry details and a clear subject line.
         </p>
 
-
-        <button
-          class="btn btn-dark"
-          type="submit"
-        >
+        <button class="btn btn-dark" type="submit">
           Email My Inquiry →
         </button>
 
       </form>
 
     </div>
-
   </div>
-
 </section>
-
 
 <script>
 
@@ -1882,14 +1355,10 @@ function sendInquiryEmail(event){
 
 </main>
 
-
 <footer>
-
   <div class="wrap footer-row">
 
-    <span>
-      © 2026 SpaceRock Solutions
-    </span>
+    <span>© 2026 SpaceRock Solutions</span>
 
     <span>
       Precision recruitment for independent pediatric dental practices.
@@ -1907,7 +1376,6 @@ function sendInquiryEmail(event){
     </a>
 
   </div>
-
 </footer>
 
 </body>
