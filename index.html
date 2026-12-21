@@ -6,54 +6,68 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="SpaceRock Solutions — precision pediatric dental recruitment for independent practices across the United States.">
 <title>SpaceRock Solutions | Pediatric Dental Recruitment</title>
+<link rel="icon" type="image/png" href="./logo.png">
 
 <style>
-:root {
-  --navy:#142b45;
-  --ink:#213d57;
-  --mint:#edf7fc;
-  --cream:#fff8e9;
+:root{
+  --navy:#14283d;
+  --ink:#20384f;
+  --mint:#eef5fa;
+  --cream:#fffaf1;
   --white:#fff;
-  --coral:#ff907b;
-  --yellow:#ffd66e;
-  --blue:#8bc9e8;
-  --green:#70bda4;
-  --muted:#637b8f;
-  --line:#d7eaf2;
-  --shadow:0 14px 36px rgba(28,67,94,.10);
-  --radius:25px;
+  --coral:#f28b78;
+  --yellow:#f4cf63;
+  --blue:#79b8d5;
+  --muted:#647688;
+  --line:#d7e6df;
+  --shadow:0 16px 45px rgba(20,40,61,.10);
+  --radius:24px;
 }
 
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
+*{box-sizing:border-box;}
 
-body {
+html{
+  scroll-behavior:smooth;
+  overflow-x:hidden;
+}
+
+body{
   margin:0;
-  background:linear-gradient(180deg,#edf7fc,#f7fbfd 48%,#fff9ed);
+  width:100%;
+  max-width:100%;
+  overflow-x:hidden;
+  background:var(--mint);
   color:var(--ink);
   font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
   line-height:1.55;
 }
 
-a { text-decoration:none; color:inherit; }
-.wrap { width:min(1160px,92%); margin:auto; }
+a{text-decoration:none;color:inherit;}
 
-.topbar {
-  height:88px;
+button,input,select,textarea{font-family:inherit;}
+
+.wrap{
+  width:min(1160px,92%);
+  margin:auto;
+  max-width:100%;
+}
+
+.topbar{
+  height:78px;
   display:flex;
   align-items:center;
   justify-content:space-between;
 }
 
-.brand-logo {
+.brand-logo{
   width:52px;
   height:52px;
-  object-fit:cover;
-  border-radius:18px;
-  box-shadow:0 8px 20px #173c5b20;
+  object-fit:contain;
+  border-radius:13px;
+  box-shadow:0 5px 18px rgba(20,43,69,.12);
 }
 
-.nav {
+.nav{
   display:flex;
   gap:26px;
   color:#53677a;
@@ -61,38 +75,31 @@ a { text-decoration:none; color:inherit; }
   font-weight:700;
 }
 
-.nav a {
-  padding:9px 13px;
-  border-radius:999px;
-}
+.nav a:hover{color:var(--navy);}
 
-.nav a:hover {
-  background:#fff;
-  color:var(--navy);
-}
+/* HERO */
 
-.hero {
-  padding:65px 0 100px;
+.hero{
+  padding:58px 0 95px;
   position:relative;
   overflow:hidden;
 }
 
-.hero-grid {
+.hero-grid{
   display:grid;
   grid-template-columns:1.2fr .8fr;
   gap:50px;
   align-items:center;
 }
 
-.pill {
+.pill{
   display:inline-flex;
   align-items:center;
   gap:8px;
   padding:8px 13px;
   border-radius:999px;
   background:#fff;
-  border:1px solid #d6eaf4;
-  box-shadow:0 5px 16px #17415b0b;
+  border:1px solid var(--line);
   font-size:.74rem;
   font-weight:850;
   letter-spacing:.08em;
@@ -100,40 +107,38 @@ a { text-decoration:none; color:inherit; }
   color:var(--navy);
 }
 
-.pill-dot {
+.pill-dot{
   width:8px;
   height:8px;
   background:var(--coral);
   border-radius:50%;
-  box-shadow:0 0 0 5px #ff907b22;
 }
 
-h1 {
+h1{
   font-size:clamp(3.1rem,6.5vw,6.1rem);
   line-height:.92;
   letter-spacing:-.07em;
   margin:22px 0;
-  max-width:780px;
 }
 
-.hero-copy {
+.hero-copy{
   font-size:1.15rem;
   color:#52687b;
   max-width:680px;
 }
 
-.cta {
+.cta{
   display:flex;
   gap:12px;
   flex-wrap:wrap;
   margin-top:28px;
 }
 
-.btn {
+.btn{
   display:inline-flex;
   align-items:center;
   justify-content:center;
-  border-radius:999px;
+  border-radius:13px;
   padding:13px 18px;
   font-weight:850;
   border:1px solid var(--navy);
@@ -142,79 +147,56 @@ h1 {
   cursor:pointer;
 }
 
-.btn:hover { transform:translateY(-2px); }
+.btn:hover{transform:translateY(-2px);}
+.btn-dark{background:var(--navy);color:white;}
+.btn-light{background:white;}
 
-.btn-dark {
-  background:var(--navy);
-  color:white;
-  box-shadow:0 6px 0 #0e2032;
-}
-
-.btn-dark:hover {
-  box-shadow:0 3px 0 #0e2032;
-  transform:translateY(2px);
-}
-
-.btn-light { background:white; }
-
-.hero-art {
+.hero-art{
   position:relative;
   min-height:370px;
 }
 
-.hero-art:before {
-  content:"✦   ·   ✧";
-  position:absolute;
-  inset:12px 0 auto 10%;
-  font-size:32px;
-  letter-spacing:34px;
-  color:#f3bd4d;
-  opacity:.8;
-}
-
-.cloud {
+.cloud{
   position:absolute;
   background:#fff;
-  border:2px solid #fff;
-  box-shadow:0 12px 30px #1b48651a;
-  border-radius:26px;
+  border:1px solid var(--line);
+  box-shadow:var(--shadow);
+  border-radius:38px;
   padding:22px;
 }
 
-.cloud.one {
+.cloud.one{
   right:5%;
   top:12%;
   width:270px;
-  border-bottom:5px solid #8bc9e8;
   transform:rotate(4deg);
 }
 
-.cloud.two {
+.cloud.two{
   left:0;
   bottom:6%;
   width:240px;
-  border-bottom:5px solid #ff907b;
   transform:rotate(-5deg);
 }
 
-.space-rock {
+.space-rock{
   width:128px;
   height:108px;
-  background:linear-gradient(145deg,#ffe58a,#ffc957);
-  border:6px solid white;
-  border-radius:47% 53% 48% 52%;
+  background:#f4cf63;
+  border:5px solid #fff;
+  border-radius:47% 53% 49% 51%;
   position:absolute;
   left:29%;
   top:28%;
   transform:rotate(-8deg);
-  box-shadow:0 12px 0 #8bc9e833,0 18px 30px #234d6a22;
+  box-shadow:9px 11px 0 rgba(75,134,173,.18);
   display:flex;
   align-items:center;
   justify-content:center;
 }
 
 .space-rock:before,
-.space-rock:after {
+.space-rock:after{
   content:"";
   position:absolute;
   width:11px;
@@ -224,10 +206,10 @@ h1 {
   top:34px;
 }
 
-.space-rock:before { left:34px; }
-.space-rock:after { right:34px; }
+.space-rock:before{left:34px;}
+.space-rock:after{right:34px;}
 
-.space-rock span {
+.space-rock span{
   position:absolute;
   left:44px;
   top:52px;
@@ -238,7 +220,7 @@ h1 {
   color:transparent;
 }
 
-.space-rock span:after {
+.space-rock span:after{
   content:"✦";
   position:absolute;
   right:-22px;
@@ -247,24 +229,24 @@ h1 {
   font-size:16px;
 }
 
-.star {
+.star{
   position:absolute;
   color:var(--coral);
   font-size:24px;
 }
 
-.s1 { right:3%; top:5%; }
-.s2 { left:9%; top:20%; color:var(--blue); }
-.s3 { right:25%; bottom:2%; color:var(--yellow); }
+.s1{right:3%;top:5%;}
+.s2{left:9%;top:20%;color:var(--blue);}
+.s3{right:25%;bottom:2%;color:var(--yellow);}
 
-.mini-stats {
+.mini-stats{
   display:flex;
   gap:9px;
   flex-wrap:wrap;
   margin-top:28px;
 }
 
-.stat {
+.stat{
   background:rgba(255,255,255,.7);
   border:1px solid var(--line);
   border-radius:12px;
@@ -274,9 +256,11 @@ h1 {
   color:#52687b;
 }
 
-section { padding:90px 0; }
+/* GENERAL SECTIONS */
 
-.section-top {
+section{padding:88px 0;}
+
+.section-top{
   display:flex;
   justify-content:space-between;
   gap:35px;
@@ -284,110 +268,99 @@ section { padding:90px 0; }
   margin-bottom:30px;
 }
 
-.kicker {
-  color:#398c9d;
+.kicker{
+  color:#4d987a;
   text-transform:uppercase;
   letter-spacing:.14em;
   font-size:.7rem;
   font-weight:900;
 }
 
-h2 {
+h2{
   font-size:clamp(2.15rem,4vw,3.5rem);
   line-height:1;
   letter-spacing:-.055em;
   margin:8px 0 0;
 }
 
-.section-top h2 { max-width:640px; }
-
-.section-desc {
+.section-desc{
   max-width:430px;
   color:var(--muted);
   margin:0;
 }
 
-.roster {
+/* CANDIDATES */
+
+.roster{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(3,minmax(0,1fr));
   gap:16px;
+  align-items:stretch;
 }
 
-.card {
+.card{
   background:#fff;
   border:1px solid var(--line);
   border-radius:var(--radius);
   box-shadow:var(--shadow);
 }
 
-.candidate {
-  padding:23px;
-  min-height:235px;
+.candidate{
+  padding:21px 21px 19px;
+  min-height:158px;
   position:relative;
   overflow:hidden;
-  border:1.5px solid #d9eaf1;
-  border-radius:22px;
-  box-shadow:0 8px 24px #2149670d;
-  transition:transform .2s,box-shadow .2s;
+  box-shadow:0 3px 12px rgba(20,40,61,.035);
+  border-radius:14px;
+  border:1px solid #dce8ef;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
 }
 
-.candidate:hover {
-  transform:translateY(-4px) rotate(-.3deg);
-  box-shadow:0 16px 30px #21496718;
-}
-
-.candidate:after {
-  content:"✦";
-  position:absolute;
-  right:18px;
-  top:13px;
-  color:var(--yellow);
-  font-size:20px;
-}
-
-.candidate-tag {
-  display:inline-flex;
-  padding:6px 10px;
-  background:#e8f5fb;
-  border-radius:999px;
-  color:#2b6683;
-  font-size:.76rem;
-  font-weight:950;
-  line-height:1.15;
-  letter-spacing:-.025em;
-  text-transform:uppercase;
-  margin:0 0 18px;
-}
-
-.candidate h3 {
-  font-size:.96rem;
-  letter-spacing:.12em;
-  line-height:1.2;
-  margin:0 0 8px;
-  color:#d47766;
-}
-
-.candidate p {
-  font-size:.86rem;
-  color:var(--muted);
+.candidate-tag{
+  display:block;
+  font-size:.78rem;
+  font-weight:850;
+  line-height:1.3;
+  letter-spacing:.015em;
+  color:#244d68;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:0;
   margin:0 0 10px;
 }
 
-.focus {
-  color:var(--ink)!important;
-  font-size:.82rem!important;
+.candidate h3{
+  font-size:.7rem;
+  letter-spacing:.11em;
+  line-height:1.3;
+  text-transform:uppercase;
+  color:#6b8292;
+  margin:0 0 9px;
+  font-weight:800;
 }
+
+.candidate p{
+  font-size:.8rem;
+  line-height:1.5;
+  color:var(--muted);
+  margin:0 0 6px;
+}
+
+.candidate p:last-child{margin-bottom:0;}
 
 /* OPPORTUNITIES */
 
-.opps {
-  background:linear-gradient(145deg,#e7f5fc,#f7fbfd 58%,#fff6e6);
+.opps{
+  background:linear-gradient(135deg,#f2f9fc 0%,#ffffff 55%,#fffaf1 100%);
   color:var(--navy);
   position:relative;
   overflow:hidden;
 }
 
-.opps:before {
+.opps:before{
   content:"";
   position:absolute;
   width:520px;
@@ -398,44 +371,32 @@ h2 {
   background:rgba(75,134,173,.07);
 }
 
-.opps .kicker { color:#4b86ad; }
-.opps .section-desc { color:#627487; }
+.opps .kicker{color:#4b86ad;}
+.opps .section-desc{color:#627487;}
 
-.opportunity-grid {
+.opportunity-grid{
   display:grid;
   grid-template-columns:repeat(2,1fr);
   gap:16px;
 }
 
-.opp {
+.opp{
   background:rgba(255,255,255,.94);
-  border:1.5px solid #dceaf0;
-  border-radius:25px;
+  border:1px solid var(--line);
+  border-radius:var(--radius);
   padding:27px;
   min-height:300px;
   position:relative;
-  box-shadow:0 9px 26px #2349670b;
-  transition:transform .2s;
 }
 
-.opp:hover { transform:translateY(-3px); }
-
-.opp:nth-child(3n+1) { border-top:5px solid #8bc9e8; }
-.opp:nth-child(3n+2) { border-top:5px solid #ff907b; }
-.opp:nth-child(3n) { border-top:5px solid #ffd66e; }
-
-.opp h3 {
+.opp h3{
   font-size:1.45rem;
   line-height:1.15;
   letter-spacing:-.035em;
   margin:11px 0 10px;
 }
 
-.opp-location {
-  display:inline-block;
-  background:#eef7fb;
-  padding:6px 10px;
-  border-radius:999px;
+.opp-location{
   font-size:.7rem;
   text-transform:uppercase;
   letter-spacing:.13em;
@@ -443,43 +404,40 @@ h2 {
   color:#4b86ad;
 }
 
-.opp p {
-  color:#627487;
-  font-size:.87rem;
-}
+.opp p{color:#627487;font-size:.87rem;}
 
-.pay {
+.pay{
   margin-top:18px;
   padding-top:16px;
   border-top:1px solid var(--line);
 }
 
-.pay strong {
+.pay strong{
   display:block;
   font-size:1rem;
   margin-bottom:5px;
 }
 
-.pay span {
+.pay span{
   display:block;
   color:#627487;
   font-size:.79rem;
 }
 
-.details {
+.details{
   margin:14px 0 0;
   padding-left:18px;
   color:#627487;
   font-size:.83rem;
 }
 
-.area {
+.area{
   margin-top:16px;
   font-size:.8rem;
   color:#627487;
 }
 
-.location-note {
+.location-note{
   text-align:center;
   margin-top:34px;
   color:#627487;
@@ -488,46 +446,17 @@ h2 {
 
 /* CONTACT */
 
-.contact-grid {
-  display:grid;
-  grid-template-columns:.85fr 1.15fr;
-  gap:18px;
-}
-
-.contact-copy {
-  padding:34px;
-  background:#fff8e9;
-  border-radius:26px;
-  border:1.5px solid #f1dfb7;
-}
-
-.contact-copy h3 {
-  font-size:2rem;
-  line-height:1.05;
-  letter-spacing:-.045em;
-  margin:12px 0;
-  color:#183651;
-}
-
-.contact-copy p { color:var(--muted); }
-
-.email {
-  display:inline-block;
-  margin-top:10px;
-  font-weight:900;
-}
-
-.inquiry-paths {
+.inquiry-paths{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:14px;
   margin-bottom:18px;
 }
 
-.inquiry-card {
+.inquiry-card{
   background:#fff;
   border:1px solid var(--line);
-  border-radius:20px;
+  border-radius:18px;
   padding:17px 19px;
   display:flex;
   align-items:center;
@@ -536,12 +465,12 @@ h2 {
   transition:.2s;
 }
 
-.inquiry-card:hover {
+.inquiry-card:hover{
   transform:translateY(-2px);
   border-color:#9fc3d8;
 }
 
-.inquiry-icon {
+.inquiry-icon{
   width:40px;
   height:40px;
   border-radius:12px;
@@ -552,27 +481,60 @@ h2 {
   color:#4b86ad;
 }
 
-.inquiry-card strong {
-  display:block;
-  font-size:.88rem;
-}
+.inquiry-card strong{display:block;font-size:.88rem;}
 
-.inquiry-card small {
+.inquiry-card small{
   display:block;
   color:var(--muted);
   font-size:.75rem;
   margin-top:2px;
 }
 
-form { padding:28px; }
+.contact-grid{
+  display:grid;
+  grid-template-columns:.85fr 1.15fr;
+  gap:18px;
+  width:100%;
+  max-width:100%;
+}
 
-.form-grid {
+.contact-copy{
+  padding:34px;
+  background:var(--cream);
+  border-radius:var(--radius);
+  border:1px solid #eadfca;
+  min-width:0;
+}
+
+.contact-copy h3{
+  font-size:2rem;
+  line-height:1.05;
+  letter-spacing:-.045em;
+  margin:12px 0;
+}
+
+.contact-copy p{color:var(--muted);}
+
+.email{
+  display:inline-block;
+  margin-top:10px;
+  font-weight:900;
+  overflow-wrap:anywhere;
+}
+
+.inquiry-form{
+  padding:28px;
+  min-width:0;
+  width:100%;
+}
+
+.form-grid{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:14px;
 }
 
-label {
+label{
   display:block;
   font-size:.75rem;
   font-weight:850;
@@ -580,8 +542,10 @@ label {
   color:#52687b;
 }
 
-input,select,textarea {
+input,select,textarea{
   width:100%;
+  max-width:100%;
+  min-width:0;
   font:inherit;
   padding:12px 13px;
   border:1px solid var(--line);
@@ -591,71 +555,143 @@ input,select,textarea {
   outline:none;
 }
 
-textarea {
-  min-height:125px;
-  resize:vertical;
-}
+textarea{min-height:125px;resize:vertical;}
+.full{grid-column:1/-1;}
 
-.full { grid-column:1/-1; }
-
-.form-note {
+.form-note{
   font-size:.73rem;
   color:var(--muted);
   margin:12px 0 17px;
 }
 
-footer {
+/* FOOTER */
+
+footer{
   padding:30px 0 40px;
   border-top:1px solid var(--line);
   color:var(--muted);
   font-size:.76rem;
-  background:#edf7fc;
 }
 
-.footer-row {
+.footer-row{
   display:flex;
   justify-content:space-between;
   gap:20px;
   flex-wrap:wrap;
 }
 
-/* RESPONSIVE LAYOUT */
-
-@media(max-width:900px) {
-  .hero-grid { grid-template-columns:1fr; }
-  .hero-art { max-width:520px; width:100%; margin:auto; }
-  .roster { grid-template-columns:repeat(2,1fr); }
-  .contact-grid { grid-template-columns:1fr; }
-  .contact-copy,form { min-width:0; width:100%; }
+.linkedin-button{
+  width:38px;
+  height:38px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--navy);
+  color:#fff;
+  border-radius:8px;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:23px;
+  font-weight:900;
+  letter-spacing:-.08em;
+  line-height:1;
+  transition:.2s ease;
+  box-shadow:0 6px 18px rgba(20,40,61,.12);
 }
 
-@media(max-width:650px) {
-  .nav { display:none; }
-  .hero { padding-top:38px; }
-  .hero-art { min-height:300px; }
-  .hero-art:before {
+.linkedin-button:hover{
+  transform:translateY(-2px);
+  background:#0a66c2;
+  color:#fff;
+}
+
+@media(max-width:650px){
+  .linkedin-button{
+    width:36px;
+    height:36px;
     font-size:22px;
-    letter-spacing:15px;
   }
-  .cloud.one { right:0; width:210px; }
-  .cloud.two { width:190px; }
-  section { padding:65px 0; }
-  .section-top { display:block; }
-  .section-desc { margin-top:14px; }
-  .roster,.opportunity-grid,.form-grid {
+}
+
+/* TABLET */
+
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+
+  .hero-art{
+    max-width:520px;
+    width:100%;
+    margin:auto;
+  }
+
+  .roster{grid-template-columns:repeat(2,minmax(0,1fr));}
+
+  .contact-grid{grid-template-columns:1fr;}
+
+  .contact-copy,.inquiry-form{
+    width:100%;
+    min-width:0;
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:650px){
+  html,body{
+    overflow-x:hidden;
+    width:100%;
+    max-width:100%;
+  }
+
+  .nav{display:none;}
+  .hero{padding-top:35px;}
+
+  .hero-art{
+    min-height:300px;
+    width:100%;
+    overflow:hidden;
+  }
+
+  .cloud.one{right:0;width:210px;}
+  .cloud.two{width:190px;}
+
+  section{padding:65px 0;}
+  .section-top{display:block;}
+  .section-desc{margin-top:14px;}
+
+  .roster,.opportunity-grid,.form-grid{grid-template-columns:1fr;}
+  .full{grid-column:auto;}
+  .inquiry-paths{grid-template-columns:1fr;}
+
+  .contact-grid{
     grid-template-columns:1fr;
+    gap:14px;
   }
-  .full { grid-column:auto; }
-  .inquiry-paths { grid-template-columns:1fr; }
-  .contact-grid { grid-template-columns:1fr; gap:14px; }
-  .contact-copy,form {
+
+  .contact-copy,.inquiry-form{
     width:100%;
     min-width:0;
     padding:22px;
   }
-  .candidate { border-radius:18px; }
-  .wrap { width:min(100% - 28px,1160px); }
-  input,select,textarea {
+
+  .wrap{
+    width:min(100% - 28px,1160px);
+    max-width:calc(100% - 28px);
+  }
+
+  .candidate,.opp,.card{
+    max-width:100%;
+    min-width:0;
+  }
+
+  .btn{max-width:100%;}
+  .cta{max-width:100%;}
+
+  h1{font-size:clamp(2.8rem,14vw,4.4rem);}
+  .hero-copy{font-size:1rem;}
+  .mini-stats{max-width:100%;}
+  .stat{max-width:100%;}
+
+  input,select,textarea{
     max-width:100%;
     min-width:0;
   }
@@ -667,8 +703,9 @@ footer {
 
 <header class="wrap topbar">
   <a class="logo" href="#top">
-    <img alt="SpaceRock Solutions" class="brand-logo" src="./logo.png">
+    <img class="brand-logo" src="./logo.png" alt="SpaceRock Solutions">
   </a>
+
   <nav class="nav">
     <a href="#roster">Candidate Roster</a>
     <a href="#opportunities">Opportunities</a>
@@ -688,7 +725,9 @@ footer {
         Pediatric dental recruitment
       </div>
 
-      <h1>Connecting Pediatric Dentists with Independent Private Practices Across the U.S.</h1>
+      <h1>
+        Connecting Pediatric Dentists with Independent Private Practices Across the U.S.
+      </h1>
 
       <p class="hero-copy">
         Professional talent acquisition focused exclusively on pediatric dental specialists and independent private practices across the United States.
@@ -706,7 +745,7 @@ footer {
       </div>
     </div>
 
-    <div aria-hidden="true" class="hero-art">
+    <div class="hero-art" aria-hidden="true">
       <span class="star s1">✦</span>
       <span class="star s2">✧</span>
       <span class="star s3">✦</span>
@@ -714,14 +753,16 @@ footer {
       <div class="space-rock"><span>smile</span></div>
 
       <div class="cloud one">
-        <strong>For practice owners</strong><br>
+        <strong>For practice owners</strong>
+        <br>
         <span style="color:#647688;font-size:.84rem">
           Targeted searches. Qualified pediatric specialists. Direct conversations.
         </span>
       </div>
 
       <div class="cloud two">
-        <strong>For pediatric specialists</strong><br>
+        <strong>For pediatric specialists</strong>
+        <br>
         <span style="color:#647688;font-size:.84rem">
           No candidate fees. Confidential access to independent practices.
         </span>
@@ -737,8 +778,12 @@ footer {
     <div class="section-top">
       <div>
         <div class="kicker">Active candidate roster</div>
-        <h2>Pediatric specialists<br>ready for the right market.</h2>
+        <h2>
+          Pediatric specialists<br>
+          ready for the right market.
+        </h2>
       </div>
+
       <p class="section-desc">
         Current profiles are shown by market. Detailed candidate information is shared privately with relevant practices.
       </p>
@@ -746,6 +791,7 @@ footer {
 
     <div class="roster">
 
+      <!-- 1 -->
       <article class="card candidate">
         <div class="candidate-tag">Denver Area · CO</div>
         <h3>Pediatric Specialist</h3>
@@ -753,6 +799,7 @@ footer {
         <p><b>Experience:</b> 5+ years of clinical pediatric practice.</p>
       </article>
 
+      <!-- 2 -->
       <article class="card candidate">
         <div class="candidate-tag">Minneapolis / St. Paul · MN</div>
         <h3>Pediatric Specialist</h3>
@@ -760,6 +807,7 @@ footer {
         <p><b>Experience:</b> 3+ years post-residency pediatric practice.</p>
       </article>
 
+      <!-- 3 -->
       <article class="card candidate">
         <div class="candidate-tag">Jacksonville Area · FL</div>
         <h3>Pediatric Specialist</h3>
@@ -767,6 +815,7 @@ footer {
         <p><b>Experience:</b> Recent residency graduate.</p>
       </article>
 
+      <!-- 4 -->
       <article class="card candidate">
         <div class="candidate-tag">Memphis Area · TN</div>
         <h3>Pediatric Specialist</h3>
@@ -774,6 +823,7 @@ footer {
         <p><b>Experience:</b> 3+ years specialized pediatric care.</p>
       </article>
 
+      <!-- 5 -->
       <article class="card candidate">
         <div class="candidate-tag">Southern California</div>
         <h3>Pediatric Specialist</h3>
@@ -781,6 +831,7 @@ footer {
         <p><b>Experience:</b> 4+ years clinical experience.</p>
       </article>
 
+      <!-- 6 -->
       <article class="card candidate">
         <div class="candidate-tag">Southern California</div>
         <h3>Pediatric Specialist</h3>
@@ -788,6 +839,7 @@ footer {
         <p><b>Experience:</b> 5+ years dedicated pediatric private practice.</p>
       </article>
 
+      <!-- 7 -->
       <article class="card candidate">
         <div class="candidate-tag">New York City Metro · NY</div>
         <h3>Pediatric Specialist</h3>
@@ -795,6 +847,7 @@ footer {
         <p><b>Experience:</b> 3+ years across hospital and private practice.</p>
       </article>
 
+      <!-- 8 -->
       <article class="card candidate">
         <div class="candidate-tag">New York City Metro · NY</div>
         <h3>Pediatric Specialist</h3>
@@ -802,6 +855,7 @@ footer {
         <p><b>Experience:</b> Recent residency graduate.</p>
       </article>
 
+      <!-- 9 -->
       <article class="card candidate">
         <div class="candidate-tag">Cleveland Area · OH</div>
         <h3>Pediatric Resident</h3>
@@ -809,6 +863,7 @@ footer {
         <p><b>Seeking:</b> Full-time pediatric dental opportunity in and around Cleveland following residency.</p>
       </article>
 
+      <!-- 10 — ATLANTA -->
       <article class="card candidate">
         <div class="candidate-tag">Atlanta · GA</div>
         <h3>Pediatric Specialist</h3>
@@ -816,6 +871,7 @@ footer {
         <p><b>Experience:</b> 4+ years of pediatric dental experience.</p>
       </article>
 
+      <!-- 11 — EAST BAY AREA, 2027 GRADUATE -->
       <article class="card candidate">
         <div class="candidate-tag">East Bay Area · CA</div>
         <h3>Pediatric Resident</h3>
@@ -823,6 +879,7 @@ footer {
         <p>Seeking a full-time pediatric dental opportunity in the East Bay Area following residency.</p>
       </article>
 
+      <!-- 12 — EAST BAY AREA -->
       <article class="card candidate">
         <div class="candidate-tag">East Bay Area · CA</div>
         <h3>Pediatric Specialist</h3>
@@ -830,6 +887,7 @@ footer {
         <p><b>Experience:</b> 2+ years.</p>
       </article>
 
+      <!-- 13 — DFW -->
       <article class="card candidate">
         <div class="candidate-tag">DFW Area · TX</div>
         <h3>Pediatric Specialist</h3>
@@ -837,6 +895,7 @@ footer {
         <p><b>Experience:</b> 3+ years of pediatric dental experience.</p>
       </article>
 
+      <!-- 14 — AUSTIN -->
       <article class="card candidate">
         <div class="candidate-tag">Austin · TX</div>
         <h3>Pediatric Specialist</h3>
@@ -844,6 +903,7 @@ footer {
         <p><b>Experience:</b> 3+ years.</p>
       </article>
 
+      <!-- 15 — SAN ANTONIO -->
       <article class="card candidate">
         <div class="candidate-tag">San Antonio · TX</div>
         <h3>Pediatric Specialist</h3>
@@ -857,14 +917,14 @@ footer {
 
 <!-- OPPORTUNITIES -->
 
-<section class="opps" id="opportunities">
+<section id="opportunities" class="opps">
   <div class="wrap">
-
     <div class="section-top">
       <div>
         <div class="kicker">Confidential private practice opportunities</div>
         <h2>Active opportunities.</h2>
       </div>
+
       <p class="section-desc">
         Current opportunities from independent practices. Specific practice identities and additional details are shared privately with qualified candidates.
       </p>
@@ -872,6 +932,7 @@ footer {
 
     <div class="opportunity-grid">
 
+      <!-- REDDING -->
       <article class="opp">
         <div class="opp-location">Redding Area · CA</div>
         <h3>Full-Time Pediatric Dentist</h3>
@@ -879,21 +940,25 @@ footer {
 
         <div class="pay">
           <strong>$1,500/day guarantee — New Graduates</strong>
-          <span>New graduate guarantee.</span><br>
+          <span>New graduate guarantee.</span>
+          <br>
           <strong>$2,000/day guarantee — Experienced Pediatric Dentists</strong>
           <span>Or 30% of collections, whichever is higher.</span>
         </div>
 
         <ul class="details">
           <li>4 days/week standard; 5-day option available</li>
-          <li>Partnership track &amp; relocation assistance</li>
+          <li>Partnership track & relocation assistance</li>
           <li>Direct clinical mentorship</li>
-          <li>Employer-paid malpractice, CE, licensing, dues, healthcare &amp; 401(k)</li>
+          <li>Employer-paid malpractice, CE, licensing, dues, healthcare & 401(k)</li>
         </ul>
 
-        <div class="area">⛰ Mountain views · hiking · lower cost of living than major California metro hubs</div>
+        <div class="area">
+          ⛰ Mountain views · hiking · lower cost of living than major California metro hubs
+        </div>
       </article>
 
+      <!-- COLUMBUS -->
       <article class="opp">
         <div class="opp-location">Columbus Area · OH</div>
         <h3>Full-Time Pediatric Dentist</h3>
@@ -903,11 +968,17 @@ footer {
           <span>Plus up to $50,000 sign-on bonus.</span>
         </div>
 
-        <p><b>Practice performance:</b> 99% collection rate; top-earning doctors reported at $650,000–$780,000 annually.</p>
+        <p>
+          <b>Practice performance:</b>
+          99% collection rate; top-earning doctors reported at $650,000–$780,000 annually.
+        </p>
 
-        <div class="area">Family-friendly suburbs · public schools · growing Midwest metro</div>
+        <div class="area">
+          Family-friendly suburbs · public schools · growing Midwest metro
+        </div>
       </article>
 
+      <!-- ASHEVILLE -->
       <article class="opp">
         <div class="opp-location">Asheville Area · NC</div>
         <h3>Full-Time Pediatric Dentist</h3>
@@ -917,11 +988,17 @@ footer {
           <span>Whichever is higher.</span>
         </div>
 
-        <p><b>Schedule:</b> 4 days/week, Monday–Thursday.</p>
+        <p>
+          <b>Schedule:</b>
+          4 days/week, Monday–Thursday.
+        </p>
 
-        <div class="area">Blue Ridge Mountains · arts culture · historic downtown</div>
+        <div class="area">
+          Blue Ridge Mountains · arts culture · historic downtown
+        </div>
       </article>
 
+      <!-- ANNAPOLIS -->
       <article class="opp">
         <div class="opp-location">Annapolis Area · MD</div>
         <h3>Full-Time Pediatric Dentist</h3>
@@ -931,11 +1008,17 @@ footer {
           <span>Whichever is higher; very good earning potential.</span>
         </div>
 
-        <p><b>Schedule:</b> Flexible 3–5 days/week.</p>
+        <p>
+          <b>Schedule:</b>
+          Flexible 3–5 days/week.
+        </p>
 
-        <div class="area">Chesapeake Bay · waterfront community · access to D.C. &amp; Baltimore</div>
+        <div class="area">
+          Chesapeake Bay · waterfront community · access to D.C. & Baltimore
+        </div>
       </article>
 
+      <!-- SAN ANTONIO -->
       <article class="opp">
         <div class="opp-location">San Antonio Area · TX</div>
         <h3>Full-Time Pediatric Dentist</h3>
@@ -945,11 +1028,16 @@ footer {
           <span>Guarantee based on experience.</span>
         </div>
 
-        <p>The 32% collection split includes hygienist/assistant procedures plus interceptive ortho/Invisalign.</p>
+        <p>
+          The 32% collection split includes hygienist/assistant procedures plus interceptive ortho/Invisalign.
+        </p>
 
-        <div class="area">Family-oriented market · Texas growth · no state individual income tax</div>
+        <div class="area">
+          Family-oriented market · Texas growth · no state individual income tax
+        </div>
       </article>
 
+      <!-- DFW, TEXAS -->
       <article class="opp">
         <div class="opp-location">DFW Area · TX</div>
         <h3>Full-Time Pediatric Dentist</h3>
@@ -958,7 +1046,9 @@ footer {
           <strong>$1,200 per diem or 35% of collections</strong>
         </div>
 
-        <p>Very good earning potential in a very good practice environment.</p>
+        <p>
+          Very good earning potential in a very good practice environment.
+        </p>
       </article>
 
     </div>
@@ -966,7 +1056,6 @@ footer {
     <div class="location-note">
       Based in Bangalore, India · Exclusively focused on placing pediatric dentists in the United States
     </div>
-
   </div>
 </section>
 
@@ -974,10 +1063,9 @@ footer {
 
 <section id="contact">
   <div class="wrap">
-
     <div class="section-top">
       <div>
-        <div class="kicker">Direct contact &amp; custom inquiries</div>
+        <div class="kicker">Direct contact & custom inquiries</div>
         <h2>Start an inquiry in under a minute.</h2>
       </div>
 
@@ -988,7 +1076,11 @@ footer {
 
     <div class="inquiry-paths">
 
-      <a class="inquiry-card" href="#contact-form" onclick="setInquiry('Practice Owner')">
+      <a
+        class="inquiry-card"
+        href="#contact-form"
+        onclick="setInquiry('Practice Owner')"
+      >
         <span class="inquiry-icon">⌂</span>
         <span>
           <strong>Practice Owners</strong>
@@ -996,10 +1088,14 @@ footer {
         </span>
       </a>
 
-      <a class="inquiry-card" href="#contact-form" onclick="setInquiry('Pediatric Specialist / Resident')">
+      <a
+        class="inquiry-card"
+        href="#contact-form"
+        onclick="setInquiry('Pediatric Specialist / Resident')"
+      >
         <span class="inquiry-icon">✦</span>
         <span>
-          <strong>Pediatric Specialists &amp; Residents</strong>
+          <strong>Pediatric Specialists & Residents</strong>
           <small>Tell us where you want to practice.</small>
         </span>
       </a>
@@ -1007,6 +1103,8 @@ footer {
     </div>
 
     <div class="contact-grid" id="contact-form">
+
+      <!-- CONTACT INFORMATION -->
 
       <div class="contact-copy">
         <div style="font-size:1.8rem">✦ 🪨</div>
@@ -1023,27 +1121,36 @@ footer {
           No candidate fees. Confidential access to independent practices.
         </p>
 
-        <p>Every inquiry goes directly to Aswin at SpaceRock Solutions.</p>
+        <p>
+          Every inquiry goes directly to Aswin at SpaceRock Solutions.
+        </p>
 
         <a class="email" href="mailto:aswin@spacerocksolutions.com">
           aswin@spacerocksolutions.com
         </a>
 
         <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px">
-
-          <button class="btn btn-dark" onclick="setInquiry('Practice Owner')" type="button">
+          <button
+            class="btn btn-dark"
+            type="button"
+            onclick="setInquiry('Practice Owner')"
+          >
             Practice Owner Inquiry
           </button>
 
-          <button class="btn btn-light" onclick="setInquiry('Pediatric Specialist / Resident')" type="button">
+          <button
+            class="btn btn-light"
+            type="button"
+            onclick="setInquiry('Pediatric Specialist / Resident')"
+          >
             Pediatric Dentist Candidate Inquiry
           </button>
-
         </div>
       </div>
 
-      <form action="mailto:aswin@spacerocksolutions.com" class="card" enctype="text/plain" method="post">
+      <!-- FORM -->
 
+      <div class="card inquiry-form" id="inquiry-form">
         <div class="form-grid">
 
           <div>
@@ -1057,50 +1164,152 @@ footer {
 
           <div>
             <label for="name">Name</label>
-            <input autocomplete="name" id="name" name="Name" required type="text">
+            <input
+              id="name"
+              name="Name"
+              type="text"
+              autocomplete="name"
+              required
+            >
           </div>
 
           <div>
             <label for="email">Email</label>
-            <input autocomplete="email" id="email" name="Email" required type="email">
+            <input
+              id="email"
+              name="Email"
+              type="email"
+              autocomplete="email"
+              required
+            >
           </div>
 
           <div>
             <label for="market">Market / Location</label>
-            <input id="market" name="Market / Location" placeholder="City, State" type="text">
+            <input
+              id="market"
+              name="Market / Location"
+              type="text"
+              placeholder="City, State"
+            >
           </div>
 
           <div class="full">
             <label for="message">Tell us what you need</label>
-            <textarea id="message" name="Message" placeholder="For example: hiring in Dallas; or seeking a role around Cleveland after residency..." required></textarea>
+            <textarea
+              id="message"
+              name="Message"
+              required
+              placeholder="For example: hiring in Dallas; or seeking a role around Cleveland after residency..."
+            ></textarea>
           </div>
 
         </div>
 
         <p class="form-note">
-          Clicking send opens a prepared email addressed to
-          <strong>aswin@spacerocksolutions.com</strong> with the form details.
+          Clicking send opens a professionally formatted email addressed to
+          <strong>aswin@spacerocksolutions.com</strong>
+          with your inquiry details and a clear subject line.
         </p>
 
-        <button class="btn btn-dark" type="submit">Email My Inquiry →</button>
-
-      </form>
+        <button
+          class="btn btn-dark"
+          type="button"
+          onclick="sendInquiryEmail()"
+        >
+          Email My Inquiry →
+        </button>
+      </div>
 
     </div>
   </div>
 </section>
 
 <script>
-function setInquiry(value) {
+function setInquiry(value){
   const select = document.getElementById('type');
   select.value = value;
 
-  document.getElementById('contact').scrollIntoView({
-    behavior:'smooth',
-    block:'center'
-  });
+  document
+    .getElementById('contact')
+    .scrollIntoView({
+      behavior:'smooth',
+      block:'center'
+    });
 
-  document.getElementById('name').focus();
+  setTimeout(function(){
+    document.getElementById('name').focus();
+  }, 450);
+}
+
+function sendInquiryEmail(){
+  const typeField = document.getElementById('type');
+  const nameField = document.getElementById('name');
+  const emailField = document.getElementById('email');
+  const marketField = document.getElementById('market');
+  const messageField = document.getElementById('message');
+
+  const requiredFields = [
+    typeField,
+    nameField,
+    emailField,
+    messageField
+  ];
+
+  for (const field of requiredFields) {
+    if (!field.checkValidity()) {
+      field.reportValidity();
+      field.focus();
+      return false;
+    }
+  }
+
+  const type = typeField.value.trim();
+  const name = nameField.value.trim();
+  const email = emailField.value.trim();
+  const market = marketField.value.trim();
+  const message = messageField.value.trim();
+
+  const inquiryLabel = type === 'Practice Owner'
+    ? 'Practice Owner Inquiry'
+    : 'Pediatric Dentist Candidate Inquiry';
+
+  const subjectParts = ['SpaceRock Solutions', inquiryLabel];
+
+  if (market) subjectParts.push(market);
+
+  const subject = subjectParts.join(' — ');
+
+  const bodyLines = [
+    'Hello Aswin,',
+    '',
+    'I would like to get in touch with SpaceRock Solutions.',
+    '',
+    'INQUIRY DETAILS',
+    '------------------------------',
+    'Inquiry type: ' + type,
+    'Name: ' + name,
+    'Email: ' + email,
+    'Market / Location: ' + (market || 'Not provided'),
+    '',
+    'MESSAGE',
+    '------------------------------',
+    message,
+    '',
+    'Thank you,',
+    name
+  ];
+
+  // CRLF line breaks and URI encoding keep the subject and body readable
+  // across common desktop and mobile email applications.
+  const body = bodyLines.join('\r\n');
+
+  const mailto = 'mailto:aswin@spacerocksolutions.com'
+    + '?subject=' + encodeURIComponent(subject)
+    + '&body=' + encodeURIComponent(body);
+
+  window.location.href = mailto;
+  return false;
 }
 </script>
 
@@ -1109,7 +1318,21 @@ function setInquiry(value) {
 <footer>
   <div class="wrap footer-row">
     <span>© 2026 SpaceRock Solutions</span>
-    <span>Precision recruitment for independent pediatric dental practices.</span>
+
+    <span>
+      Precision recruitment for independent pediatric dental practices.
+    </span>
+
+    <a
+      class="linkedin-button"
+      href="https://in.linkedin.com/company/spacerock-solutions"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="SpaceRock Solutions on LinkedIn"
+      title="SpaceRock Solutions on LinkedIn"
+    >
+      <span aria-hidden="true">in</span>
+    </a>
   </div>
 </footer>
 
