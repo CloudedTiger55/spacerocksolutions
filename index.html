@@ -1116,13 +1116,7 @@ function sendInquiryEmail(event) {
   const message = document.getElementById('message').value.trim();
 
   const isPracticeOwner = type === 'Practice Owner';
-  const inquiryLabel = isPracticeOwner
-    ? 'Practice Owner Inquiry'
-    : 'Pediatric Dentist Candidate Inquiry';
-
-  const subjectParts = ['SpaceRock Solutions', inquiryLabel];
-  if (market) subjectParts.push(market);
-  const subject = subjectParts.join(' — ');
+  const subject = 'SpaceRock Solutions Inquiry';
 
   const introduction = isPracticeOwner
     ? 'I am reaching out to discuss pediatric dentist recruitment needs at our practice through SpaceRock Solutions.'
@@ -1134,14 +1128,12 @@ function sendInquiryEmail(event) {
     introduction,
     '',
     'INQUIRY DETAILS',
-    '------------------------------',
     'Inquiry type: ' + type,
     'Name: ' + name,
     'Email: ' + email,
     'Market / Location: ' + (market || 'Not provided'),
     '',
     'MESSAGE',
-    '------------------------------',
     message,
     '',
     'Thank you,',
