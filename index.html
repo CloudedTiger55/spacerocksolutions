@@ -1042,7 +1042,7 @@ footer {
         </div>
       </div>
 
-      <form action="mailto:aswin@spacerocksolutions.com" class="card" enctype="text/plain" method="post">
+      <form id="inquiry-form" class="card" onsubmit="return sendInquiryEmail(event)">
 
         <div class="form-grid">
 
@@ -1101,6 +1101,60 @@ function setInquiry(value) {
   });
 
   document.getElementById('name').focus();
+}
+
+function sendInquiryEmail(event) {
+  event.preventDefault();
+
+  const form = document.getElementById('inquiry-form');
+  if (!form.reportValidity()) return false;
+
+  const type = document.getElementById('type').value.trim();
+  const name = document.getElementById('name').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const market = document.getElementById('market').value.trim();
+  const message = document.getElementById('message').value.trim();
+
+  const isPracticeOwner = type === 'Practice Owner';
+  const inquiryLabel = isPracticeOwner
+    ? 'Practice Owner Inquiry'
+    : 'Pediatric Dentist Candidate Inquiry';
+
+  const subjectParts = ['SpaceRock Solutions', inquiryLabel];
+  if (market) subjectParts.push(market);
+  const subject = subjectParts.join(' — ');
+
+  const introduction = isPracticeOwner
+    ? 'I am reaching out to discuss pediatric dentist recruitment needs at our practice through SpaceRock Solutions.'
+    : 'I am reaching out to explore pediatric dentist opportunities through SpaceRock Solutions.';
+
+  const bodyLines = [
+    'Hello Aswin,',
+    '',
+    introduction,
+    '',
+    'INQUIRY DETAILS',
+    '------------------------------',
+    'Inquiry type: ' + type,
+    'Name: ' + name,
+    'Email: ' + email,
+    'Market / Location: ' + (market || 'Not provided'),
+    '',
+    'MESSAGE',
+    '------------------------------',
+    message,
+    '',
+    'Thank you,',
+    name
+  ];
+
+  const body = bodyLines.join('\r\n');
+  const mailto = 'mailto:aswin@spacerocksolutions.com'
+    + '?subject=' + encodeURIComponent(subject)
+    + '&body=' + encodeURIComponent(body);
+
+  window.location.href = mailto;
+  return false;
 }
 </script>
 
